@@ -1,5 +1,5 @@
 # Replace with your EC2-3 (Web-Prod) Private IP when deploying from EC2-2
-PROD_HOST ?= 10.0.0.100
+PROD_HOST ?= 172.31.5.206
 PROD_USER ?= ubuntu
 PROD_DIR  ?= /var/www/html
 
