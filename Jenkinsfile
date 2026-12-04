@@ -41,7 +41,7 @@ pipeline {
                     steps {
                         echo 'Scanning for hardcoded secrets...'
                         sh '''
-                            if grep -rn "PRIVATE KEY" . --exclude-dir=.git; then
+                            if grep -rn "PRIVATE KEY" . --exclude-dir=.git --exclude=Jenkinsfile; then
                                 echo "ERROR: Private key detected in repository!"
                                 exit 1
                             fi
